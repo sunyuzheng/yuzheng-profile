@@ -1,0 +1,46 @@
+name: Refresh public numbers and BIOS
+
+# Every day: read the three public counts (community members, project posts, guests),
+# write them into facts.json when the public wording changes or the stored date is a week old,
+# and rebuild BIOS.md. On a push that touches the bios sources, just rebuild BIOS.md.
+on:
+  schedule:
+    - cron: "17 14 * * *"   # 06:17 Pacific
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["bios/**", "facts.json", "tools/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh numbers from public data
+        if: github.event_name != 'push'
+        run: python3 tools/refresh_metrics.py --write
+      - name: Build BIOS.md
+        run: python3 tools/build_bios.py
+      - name: Check BIOS.md
+        run: python3 tools/build_bios.py --check
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- facts.json BIOS.md; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add facts.json BIOS.md
+          git commit -m "Refresh public numbers and rebuild BIOS.md"
+          git push

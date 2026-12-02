@@ -60,11 +60,14 @@ That intellectual spine connects his work in causal reasoning, product analytics
 2. `CONTEXT.md` is the short starting context for important work.
 3. `PROFILE.md` governs the coherent narrative; `THESIS.md` owns the durable belief, intellectual foundations, and supporting principles; `DATED_VIEWS.md` keeps time-sensitive hypotheses separate.
 4. `ECOSYSTEM.md` governs the relationship between the parts.
-5. `BIOS.md` contains ready-to-use copy and may be adapted to context.
+5. `BIOS.md` starts with how to choose an introduction for an audience, then gives ready-to-use copy and the owner-approved precedents. It is generated from `bios/template.md`, `bios/PRECEDENTS.md`, and `facts.json`; edit those, not `BIOS.md`.
 6. The public website at [lizheng.ai](https://www.lizheng.ai/) is the current presentation layer.
 
 ## Maintenance
 
-Current through **2026-08-31**.
+- **Changing numbers update themselves.** `tools/refresh_metrics.py` reads three public sources every day (community members from the community map data, project posts from the project wall data, guests from the Open Context catalog) and writes `facts.json` when the rounded public wording changes or the stored date is a week old. The GitHub workflow `refresh-profile.yml` runs it and rebuilds `BIOS.md`. Metrics without a public source (followers, paying learners, Maven) are listed by the script when they have not been checked for 120 days.
+- **Bios are built, not hand-copied.** `python3 tools/build_bios.py` renders `BIOS.md`; `--check` fails when `BIOS.md` is stale or when the template types a changing number by hand.
+- **Precedents grow from real use.** When Yuzheng approves or corrects how he is introduced somewhere, add a dated entry to `bios/PRECEDENTS.md` (the local nightly review proposes these from his conversations; he approves them). Precedents set a floor for similar surfaces; they are not templates.
+- **Public pages are checked weekly.** `python3 tools/check_surfaces.py` lists numbers on lizheng.ai, ai-builders.com, staysuperlinear.com and this repository's narrative files that no longer match `facts.json`, plus retired wording. It only reports.
 
-When a number or role changes, update the smallest relevant fact, its `as_of` date, and the supporting evidence. Git history serves as the changelog; this repository intentionally avoids a large governance layer.
+When a role or a non-automated number changes, update the smallest relevant fact, its `as_of` date, and the supporting evidence. Git history serves as the changelog; this repository intentionally avoids a large governance layer.

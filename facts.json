@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Yuzheng Sun / 立正 public profile facts",
-    "as_of": "2026-08-31",
+    "as_of": "2026-12-01",
     "scope": "Public, reusable records. Identity, career, metrics, current work, initiatives, books, and links are factual or current-state records; dated_judgments preserve claims made at the time; endorsements are third-party quotations; outcomes are bounded case records. Volatile metrics require date checks.",
     "canonical_profile": "https://www.lizheng.ai/",
     "record_kinds": {
@@ -54,16 +54,38 @@
     {
       "organization": "Cornell University",
       "role": "PhD in Economics",
+      "expression_context": {
+        "full_zh": "康奈尔大学经济学博士",
+        "compact_zh": "康奈尔经济学博士",
+        "full_en": "PhD in Economics from Cornell",
+        "byline_en": "Yuzheng Sun, PhD",
+        "answers_zh": "有没有扎实的研究和分析训练",
+        "semantic_boundary": "博士学位；不写成在康奈尔任教"
+      },
       "stability": "durable"
     },
     {
       "organization": "Amazon",
       "role": "Economist",
+      "expression_context": {
+        "full_zh": "亚马逊经济学家",
+        "compact_zh": "Amazon经济学家",
+        "full_en": "Economist at Amazon",
+        "answers_zh": "在美国大厂一线做过什么",
+        "semantic_boundary": "经济学家岗位（偏数据科学，做产品）；不写成管理岗"
+      },
       "stability": "durable"
     },
     {
       "organization": "Meta",
       "role": "Data Scientist",
+      "expression_context": {
+        "full_zh": "Meta数据科学家",
+        "compact_zh": "Meta数据科学家",
+        "full_en": "Data Scientist at Meta",
+        "answers_zh": "在美国大厂一线做过什么",
+        "semantic_boundary": "数据科学家岗位"
+      },
       "stability": "durable"
     },
     {
@@ -71,6 +93,15 @@
       "role": "Vice Director, Data & AI",
       "detail": "Led a 30-person data and AI team and received Tencent's highest performance rating in two consecutive cycles",
       "evidence_note": "Owner-confirmed and published in the version history of the preface to 真本事 as 双五星绩效",
+      "expression_context": {
+        "full_zh": "腾讯IEG数据与AI副总监（带领30人团队）",
+        "compact_zh": "腾讯副总监",
+        "shortest_zh": "前腾讯总监",
+        "full_en": "Vice Director, Data & AI at Tencent IEG",
+        "compact_en": "a vice director at Tencent IEG",
+        "answers_zh": "带过团队吗，懂中国大厂和组织里怎么落地吗",
+        "semantic_boundary": "「腾讯总监」是社交简介和窄位置的通行简写；不写成腾讯副总裁、VP或高管"
+      },
       "stability": "durable"
     },
     {
@@ -84,7 +115,10 @@
         "expanded_zh": "曾任Statsig Principal Data Scientist；立正离开后，Statsig于2025年被OpenAI收购",
         "compact_is_atomic": true,
         "compact_zh_poster_meaning": "立正是Statsig早期成员；Statsig后来被OpenAI收购",
-        "semantic_boundary": "不能改写为立正随团队被收购、加入OpenAI或参与收购"
+        "semantic_boundary": "不能改写为立正随团队被收购、加入OpenAI或参与收购",
+        "full_en": "Principal Data Scientist and sole evangelist at Statsig, which OpenAI acquired in 2025 after he had left",
+        "compact_en": "an early member of Statsig, the team later acquired by OpenAI",
+        "answers_zh": "离AI前沿和硅谷创业公司有多近"
       },
       "source": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
       "completion_source": "https://www.statsig.com/blog/statsig-2025-recap",
@@ -94,6 +128,15 @@
       "organization": "Superlinear Academy",
       "role": "Founder",
       "detail": "Superlinear Academy is the parent institution and master brand; AI Builders and Stay Superlinear are products within it. Where Yuzheng and Yage appear together, both are titled co-founders (owner-confirmed 2026-10-04)",
+      "expression_context": {
+        "full_zh": "超线性学院创始人",
+        "compact_zh": "Superlinear Academy创始人",
+        "with_yage_zh": "联合创始人",
+        "full_en": "Founder of Superlinear Academy",
+        "with_yage_en": "co-founder",
+        "answers_zh": "现在在做什么，教过多少人",
+        "semantic_boundary": "单独介绍立正写创始人；只有和鸭哥一起出现时两人都写联合创始人（2026-10-04）"
+      },
       "stability": "current"
     }
   ],
@@ -124,12 +167,13 @@
       "observed_published_guest_videos": 411,
       "observed_separate_recordings": "about 190 (183 to 194, grouped by hand)",
       "observed_podcast_conversation_episodes": 336,
-      "as_of": "2026-11-10",
+      "as_of": "2026-12-01",
       "previous": "200+ public conversations as of 2026-07-12 (read off the guest archive without separating recordings from videos)",
       "volatility": "medium",
       "source": "Guest archive at https://www.lizheng.ai/guests, generated from the Open Context guest catalog; podcast feed https://feeds.transistor.fm/kedaibiao for the numbered 对话 episodes",
       "site_note": "lizheng.ai no longer types these numbers by hand: each build reads the guest and video counts from the pinned guest catalog and writes them rounded down (150多位嘉宾 / 150+ guests), with the exact counts on /guests.",
-      "public_reuse_boundary": "Count guests, not sessions: public copy says conversations with 150+ guests (150多位嘉宾). The 157 entries are 144 individuals, 7 groups, 5 unnamed guests and 1 virtual character, about 162 people. The 411 videos include members-only full versions, the public cuts of the same recording and short clips, so do not call them 411 conversations. Counting each recording once gives about 190, so 200+ 场 is retired unless a new count supports it."
+      "public_reuse_boundary": "Count guests, not sessions: public copy says conversations with 150+ guests (150多位嘉宾). The 157 entries are 144 individuals, 7 groups, 5 unnamed guests and 1 virtual character, about 162 people. The 411 videos include members-only full versions, the public cuts of the same recording and short clips, so do not call them 411 conversations. Counting each recording once gives about 190, so 200+ 场 is retired unless a new count supports it.",
+      "refresh": "Guest count refreshed by tools/refresh_metrics.py from the Open Context guest catalog (https://raw.githubusercontent.com/sunyuzheng/lizheng-open-context/main/catalog/guests.json, entities)."
     },
     {
       "id": "maven_rating",
@@ -155,15 +199,16 @@
     {
       "id": "community_projects",
       "value": "900+",
-      "observed_published_posts": 919,
+      "observed_published_posts": 994,
       "observed_project_or_practice_posts_excluding_guide": 918,
       "label": "public project posts in the free Superlinear Academy community",
-      "as_of": "2026-10-31",
+      "as_of": "2026-12-01",
       "previous": "700+ (719 published posts) as of 2026-08-20",
       "volatility": "high",
       "source": "Private Circle Admin API list_posts(space_id=1391825, status=published); public community at https://www.superlinear.academy/",
       "public_reuse_boundary": "Public copy may say 900+ real project or practice posts. The runtime count includes one board guide and may include multiple updates to the same underlying project, so do not present the exact post count as a deduplicated count of distinct products.",
-      "observed_published_posts_2026_11_10": 954
+      "observed_published_posts_2026_11_10": 954,
+      "refresh": "Refreshed by tools/refresh_metrics.py from the project wall data (https://kwicxc1px65aokwa.public.blob.vercel-storage.com/community/wall/wall.json, field total = published Share Your Projects posts)."
     },
     {
       "id": "community_project_comments",
@@ -185,18 +230,19 @@
     },
     {
       "id": "free_community_members",
-      "value": "28,476",
+      "value": "30,209",
       "public_wording": "30,000+",
       "public_wording_zh": "3万+",
       "label": "members who completed profile setup in the free Superlinear Academy community",
-      "as_of": "2026-11-10",
+      "as_of": "2026-12-01",
       "previous": "21,686 as of 2026-08-20; 24,536 as of 2026-09-30; 27,137 as of 2026-10-31; 28,377 in the map data on 2026-11-10",
       "volatility": "high",
       "source": "Circle Admin API list_community_members(status=active), as published every day in the community map's data (https://city.lizheng.ai/); public community at https://www.superlinear.academy/",
       "site_note": "lizheng.ai states max(map count, 30,000), rounded down to the thousand (30,000+ / 3万) until the map's own count passes 30,000; the map's dots and its label keep the map's count.",
       "public_reuse_boundary": "Public copy says 30,000+ members / 3万+ in the free community (or 三万多人 in prose). Circle's active status means profile setup is complete; it does not mean behaviorally active, and the 30,000+ figure also includes invited accounts and the Maven waitlist, so do not call it 30,000 active or profile-complete members. Do not present it as paid Stay membership.",
       "public_wording_basis": "Yuzheng, 2026-11-10: say 30,000+ / 3万+. The figure counts every community account, including invited people who have not finished their profile (Circle list_community_members status=all: 29,417 on 2026-11-10), plus the Maven waitlist. It is wider than the profile-complete count in `value`.",
-      "all_accounts_including_invited": "29,417"
+      "all_accounts_including_invited": "29,417",
+      "refresh": "Refreshed by tools/refresh_metrics.py from the community map data (https://kwicxc1px65aokwa.public.blob.vercel-storage.com/community/city.json, field count = Circle members with status active)."
     }
   ],
   "current_work": [
