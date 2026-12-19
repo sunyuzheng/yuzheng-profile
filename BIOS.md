@@ -2,7 +2,7 @@
 
 <!-- 这个文件由 tools/build_bios.py 生成，不要直接改。要改文字改 bios/template.md，要改先例改 bios/PRECEDENTS.md，要改数字和头衔改 facts.json。 -->
 
-- **Current through:** 2026-12-12（数字取自 facts.json；成员、项目、嘉宾三个数每天从公开数据自动刷新）
+- **Current through:** 2026-12-19（数字取自 facts.json；成员、项目、嘉宾三个数每天从公开数据自动刷新）
 
 ## 先读这一段：怎么写一段介绍
 
@@ -107,7 +107,7 @@ When Yuzheng is introduced alone, his Superlinear title is founder (`Superlinear
 
 ### Recommended one-paragraph introduction
 
-Yuzheng Sun is the founder of Superlinear Academy and holds a PhD in Economics from Cornell. He was an economist at Amazon, a data scientist at Meta, a vice director at Tencent IEG, and an early member of Statsig, the team later acquired by OpenAI. Since 2020, he has published conversations with 160+ guests, among them technology leaders and AI researchers, and built a cross-platform audience of 400K+. His courses have served 3,000+ paying learners, while Superlinear's free community now includes 31,000+ members and 1,000+ shared real-world projects. Across public work, education, community, and enterprise programs, he pursues one question: once AI changes the capability and cost frontier, how should people and organizations redesign work and make things worth keeping? His defining idea is **MAKE WHAT LASTS.**
+Yuzheng Sun is the founder of Superlinear Academy and holds a PhD in Economics from Cornell. He was an economist at Amazon, a data scientist at Meta, a vice director at Tencent IEG, and an early member of Statsig, the team later acquired by OpenAI. Since 2020, he has published conversations with 160+ guests, among them technology leaders and AI researchers, and built a cross-platform audience of 400K+. His courses have served 3,000+ paying learners, while Superlinear's free community now includes 32,000+ members and 1,000+ shared real-world projects. Across public work, education, community, and enterprise programs, he pursues one question: once AI changes the capability and cost frontier, how should people and organizations redesign work and make things worth keeping? His defining idea is **MAKE WHAT LASTS.**
 
 ### Founder / investor spoken introductions
 
@@ -117,7 +117,7 @@ Yuzheng Sun is the founder of Superlinear Academy and holds a PhD in Economics f
 
 **Business**
 
-> I’m Yuzheng Sun, founder of Superlinear. We are building around one belief: **MAKE WHAT LASTS.** As AI makes ordinary output cheaper, people need the judgment and craft to make work worth choosing—and the capability to make it reliable in the real world. I have a PhD in Economics from Cornell, led a 30-person data and AI team at Tencent, and was Principal Data Scientist at Statsig, the experimentation company later acquired by OpenAI. We’ve taught 3,000+ paying learners, and the free community has grown past 31,000 members.
+> I’m Yuzheng Sun, founder of Superlinear. We are building around one belief: **MAKE WHAT LASTS.** As AI makes ordinary output cheaper, people need the judgment and craft to make work worth choosing—and the capability to make it reliable in the real world. I have a PhD in Economics from Cornell, led a 30-person data and AI team at Tencent, and was Principal Data Scientist at Statsig, the experimentation company later acquired by OpenAI. We’ve taught 3,000+ paying learners, and the free community has grown past 32,000 members.
 
 These are conversational adapters, not complete biographies. The personal version explains the belief through Yuzheng’s path; the business version shows why Superlinear is a credible institution for pursuing it. In founder and investor settings, the Statsig role together with the later OpenAI acquisition remains a high-information signal, while the chronology stays explicit.
 
@@ -133,7 +133,7 @@ Yuzheng Sun has a PhD in Economics from Cornell and is the founder of Superlinea
 
 Yuzheng Sun has a PhD in Economics from Cornell and is an operator, author, and founder of Superlinear Academy. His career spans Amazon, Meta, Tencent IEG, and Statsig, where he worked across economics, data science, product experimentation, AI leadership, and organizational learning.
 
-Since 2020, he has hosted conversations with AI researchers, technology founders, investors, and operators. As of December 2026, he has published public conversations with 160+ guests, has a cross-platform following of 400K+, and has served 3,000+ paying learners; Superlinear Academy's free community includes 31,000+ members and 1,000+ shared real-world projects. His defining idea is `MAKE WHAT LASTS`: turn hard-won understanding and lived craft into work its maker is willing to remain responsible for—and that the world remains willing to choose.
+Since 2020, he has hosted conversations with AI researchers, technology founders, investors, and operators. As of December 2026, he has published public conversations with 160+ guests, has a cross-platform following of 400K+, and has served 3,000+ paying learners; Superlinear Academy's free community includes 32,000+ members and 1,000+ shared real-world projects. His defining idea is `MAKE WHAT LASTS`: turn hard-won understanding and lived craft into work its maker is willing to remain responsible for—and that the world remains willing to choose.
 
 ### Full narrative
 
@@ -141,7 +141,7 @@ Yuzheng Sun has a PhD in Economics from Cornell and is an operator, author, and 
 
 The throughline is not the list of companies. It is the attempt to learn what remains real beyond a credential or title, then make what remains valuable beyond the system that scores it. Economics trained him to build explicit world models through causality, prediction, and falsification. Product and leadership roles at Amazon, Meta, and Tencent exposed him to tacit, high-dimensional craft that cannot be learned from principles alone, still has to answer for results, and continually corrects the explicit model. Moving from leading a 30-person team at Tencent into early-stage Statsig, then into founder-led work, progressively shortened the distance between judgment and external consequence. Startups and institutions can both create real value or their own forms of performance. An internal scoreboard cannot substitute for whether users, customers, collaborators, or the world continue to choose the work. His later courses, communities, enterprise programs, books, and public conversations keep pursuing that same standard.
 
-As of December 2026, Yuzheng has hosted public conversations with 160+ guests, among them researchers, founders, executives, investors, and operators, has a cross-platform following of 400K+, and has served 3,000+ paying learners through AI Builders; Superlinear Academy's free community includes 31,000+ members and 1,000+ shared real-world projects. He co-authored *Growth Data Analytics Playbook* and wrote *真本事：从会工作到会赚钱*. In 2021, he publicly explained why the dominant AI paradigm could automate narrow settings without acquiring general understanding. In February 2023, before GPT-4, *The Five Most Important Questions About ChatGPT* argued that one of those limits had been broken and reasoned forward to falling inference costs, tool-connected workflows, persistent memory, direct result delivery, and AI-native systems. The later review also keeps the major errors on the record.
+As of December 2026, Yuzheng has hosted public conversations with 160+ guests, among them researchers, founders, executives, investors, and operators, has a cross-platform following of 400K+, and has served 3,000+ paying learners through AI Builders; Superlinear Academy's free community includes 32,000+ members and 1,000+ shared real-world projects. He co-authored *Growth Data Analytics Playbook* and wrote *真本事：从会工作到会赚钱*. In 2021, he publicly explained why the dominant AI paradigm could automate narrow settings without acquiring general understanding. In February 2023, before GPT-4, *The Five Most Important Questions About ChatGPT* argued that one of those limits had been broken and reasoned forward to falling inference costs, tool-connected workflows, persistent memory, direct result delivery, and AI-native systems. The later review also keeps the major errors on the record.
 
 Today, Superlinear is Yuzheng's defining work in progress and the institution he is building so that more people can pursue defining work of their own. Its free community, AI Builders courses, Stay Superlinear membership, and enterprise programs take different responsibilities: help people develop capability that survives beyond a credential, bring it into contact with real questions and projects, and let users, peers, organizations, and the market answer. They provide tools and conditions; they do not make the work on anyone's behalf.
 
@@ -159,7 +159,7 @@ When a technical, product, or investment audience is asking about foresight, exp
 
 ### Learning or community audience
 
-When a learning or community audience is deciding whether the work has depth, scale, and a real practitioner environment, 3,000+ paying learners, 55 selected AI Architect course projects, the 5.0 Maven rating, and the 31,000+ members, 1,000+ public project posts, and 8,000+ project comments in the free Superlinear Academy community are efficient opening signals. The distinctive story is not merely a large audience: people can repeatedly see real work, first-hand judgment, failure, feedback, and progress across fields. Keep the course and community corpora distinct in the underlying facts, then use the combination to tell the broader learning-and-building story. Member cases, project progress, and longitudinal records can add the human mechanism when the format has room.
+When a learning or community audience is deciding whether the work has depth, scale, and a real practitioner environment, 3,000+ paying learners, 55 selected AI Architect course projects, the 5.0 Maven rating, and the 32,000+ members, 1,000+ public project posts, and 8,000+ project comments in the free Superlinear Academy community are efficient opening signals. The distinctive story is not merely a large audience: people can repeatedly see real work, first-hand judgment, failure, feedback, and progress across fields. Keep the course and community corpora distinct in the underlying facts, then use the combination to tell the broader learning-and-building story. Member cases, project progress, and longitudinal records can add the human mechanism when the format has room.
 
 ### Experienced professionals and later-career learners
 
