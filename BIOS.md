@@ -232,3 +232,16 @@ When a media, speaker, or general audience needs quick orientation, the cross-do
 - 用在：所有提到课程评分的地方
 - 定下的写法：只写 5.0，不写多少人评的
 - 它纠正了什么：评分人数这类数字不显得厉害，还要多解释一句
+
+### 2026-12-15 · LinkedIn个人标题
+- 用在：[立正的LinkedIn个人主页](https://www.linkedin.com/in/yuzhengsun/)。立正亲自更新，已核对上线文字。
+- 定下的写法：Founder of Superlinear Academy, a community of experts using AI to do the best work of their lives.
+- 它纠正了什么：谈到专家和AI时，说出这群人想做成什么。读者能从这句话里看到自己未来想做的作品。
+- 只对这一处成立：这是创始人的个人标题，学院的英文品牌主张仍为MAKE WHAT LASTS.
+
+### 2026-12-20 · 个人站首屏，说和谁对话的那一行
+- 观众：第一次来个人站的人，只扫一眼
+- 它纠正了什么：想用一句话总结嘉宾时，立正自己先否了两个词：「各界成功人士不太好啊，各界名流可能也不太好」。他要的是「既有格调，然后又不显得是在炫耀」「看上去是个 factual 的 statement」
+- 定下的写法：不用给人打分的词（成功人士、名流、顶尖）。每一类嘉宾用一件读者能自己核对的事来说（办的公司、拿的奖、职位），几类来自不同的圈子，合起来就是「各界」，人数放最后。立正看过样稿回「上线」，没改字
+- 线上现在是：「对话Databricks联合创始人、普利策奖得主、中美大厂高管等160+嘉宾」；英文 Guests include a Databricks co-founder and a Pulitzer winner, plus Big Tech executives · 160+ in all。句尾的人数由站点按嘉宾目录自动写，会变
+- 往后怎么用：这是只露 B 的位置。要总结一群人时，先找能核对的事实，别找形容词；挑哪几类按这一次的观众认得什么来定，不照抄这三项
