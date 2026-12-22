@@ -79,6 +79,8 @@
     {
       "organization": "Meta",
       "role": "Data Scientist",
+      "detail": "Tech Lead",
+      "evidence_note": "Owner-stated 2026-12-21: asked for the Meta line of the résumé on lizheng.ai to read 数据科学家 · Tech Lead. The default short expressions below are unchanged",
       "expression_context": {
         "full_zh": "Meta数据科学家",
         "compact_zh": "Meta数据科学家",
