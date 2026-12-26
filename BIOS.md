@@ -2,7 +2,7 @@
 
 <!-- 这个文件由 tools/build_bios.py 生成，不要直接改。要改文字改 bios/template.md，要改先例改 bios/PRECEDENTS.md，要改数字和头衔改 facts.json。 -->
 
-- **Current through:** 2026-12-19（数字取自 facts.json；成员、项目、嘉宾三个数每天从公开数据自动刷新）
+- **Current through:** 2026-12-26（数字取自 facts.json；成员、项目、嘉宾三个数每天从公开数据自动刷新）
 
 ## 先读这一段：怎么写一段介绍
 
